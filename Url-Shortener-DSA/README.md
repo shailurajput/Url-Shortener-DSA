@@ -1,8 +1,8 @@
 
-# Distributed URL Shortener (C++)
+# Url-Shortener-DSA (C++)
 
 ## Overview
-A FAANG-style distributed URL shortening service implemented using C++ and core Data Structures.
+URL shortening service implemented using C++ and core Data Structures.
 
 ## Features
 - Base62 counter-based encoding
@@ -17,5 +17,4 @@ g++ main.cpp -o shortener
 ./shortener
 ```
 
-## Author
-FAANG-Oriented Project
+
